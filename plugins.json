@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-03T20:11:52.796Z",
+  "updated": "2026-12-03T20:12:11.742Z",
   "abt": {},
   "otax": {},
   "robotone": {},
@@ -84,7 +84,11 @@
   },
   "velta": {},
   "livre": {},
-  "studiochorus": {},
+  "studiochorus": {
+    "6e19781e78cb4f12afac07c07582b736f6b85ed2d4952b686e23bf7b54e132e3": {
+      "a": true
+    }
+  },
   "graziaz": {},
   "echoorbit": {
     "531927d6d7155ab7f552c74641c657d10a6e0591a9997a6af1c4d328f73a7cc8": {
